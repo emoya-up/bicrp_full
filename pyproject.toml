@@ -1,0 +1,36 @@
+[project]
+name = "achilles-explains-biometrics"
+version = "0.1.0"
+description = "Method to establish similarity in a privacy-preserving domain"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "kagglehub>=0.3.12",
+    "matplotlib>=3.10.3",
+    "numpy>=2.3.1",
+    "pandas>=2.3.1",
+    "pyqt6>=6.9.1",
+    "zennit<=0.4.6",
+    "opencv-python>=4.0.0",
+    "ipykernel>=6.30.0",
+    "scikit-learn>=1.7.2",
+    "zennit-crp>=0.6.0",
+    "scikit-image>=0.26.0",
+    "onnxruntime-gpu>=1.28.0",
+    "facenet-pytorch>=2.5.3",
+    "rembg[gpu]>=2.0.77",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "ftfy>=6.3.1",
+    "regex>=2026.9.10",
+    "clip",
+    "transformers>=5.17.0",
+    "semanticlens>=0.2.1",
+    "seaborn>=0.13.2",
+    "cmasher>=1.9.2",
+    "umap-learn>=0.5.7",
+]
+
+[tool.uv.sources]
+clip = { git = "https://github.com/openai/CLIP.git" }

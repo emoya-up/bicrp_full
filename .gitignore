@@ -1,0 +1,24 @@
+# models
+models/haarcascade_frontalface_default.xml
+checkpoints/*
+
+# data
+data/ID_dataset
+data/download
+data/MIDV2020
+data/MIDV
+
+# pycache and CI/CD-related files
+*__pycache__*
+.venv
+.vscode
+
+# TBD
+handle_data.ipynb
+train.ipynb
+uv.lock
+ReField/*
+results/*
+feature_viz
+feature_viz_norm
+crp_feature_viz
